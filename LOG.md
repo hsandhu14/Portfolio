@@ -90,6 +90,14 @@ This is my record of what I asked the AI for while building my portfolio site, w
 
 **What I changed:** The card is now marked Completed, the release counter says 4 / 5, and the button links to the live game. There's no repository button because the repo is private. The reflection is a draft that I need to read over and put into my own words.
 
+## Entry 10: Artifact 5, the moonshot
+
+**What I asked:** I gave Claude Code my moonshot idea, Convoy, a group road-trip coordinator for Teslas, and asked it to add it to the portfolio as the moonshot project.
+
+**What came back:** The last placeholder ("Idea: Tool for a Real User") became a Moonshot card with a dashed violet border so it stands apart from the finished artifacts. It explains the problem (Tesla's navigation plans charging for one car at a time, so a group gets split across Superchargers) and the idea (connect every car through the Tesla Fleet API and plan for the whole group). The status is "Planning, details to come," and there are no repo or demo links yet.
+
+**What I changed:** The release counter stays at 4 / 5 because the moonshot isn't built yet. I'll add the details, links and a reflection once the project takes shape.
+
 ## Deployment
 
 1. Uploaded `index.html` and `LOG.md` to the root of the `Portfolio` repo.
