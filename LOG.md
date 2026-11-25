@@ -98,6 +98,14 @@ This is my record of what I asked the AI for while building my portfolio site, w
 
 **What I changed:** The release counter stays at 4 / 5 because the moonshot isn't built yet. I'll add the details, links and a reflection once the project takes shape.
 
+## Entry 11: Moonshot renamed to Veyntro, progress update
+
+**What I asked:** Convoy is now called Veyntro. I asked Claude Code to read the repo (`manimann13/veyntro`) and update the moonshot card with what has been built, and to say that I'm building the user interface next.
+
+**What came back:** Claude Code found that Phases 1 and 2 (of 6) are built: sign-in, creating and joining trips, vehicle and settings screens, a Convex backend that checks trip membership, a car simulator, and CI with tests and a secret scan. The repo lists Mankirat Mann as the owner and nearly all commits are his; my commit added the idea of showing gas cars a route with a fuel stop that lines up with the group's charging stop. Like BattleShip, the card is now a team project: the summary describes what the team built, a "My part" section states my contribution and that I'm building the user interface next, and it links to the repository.
+
+**What I changed:** The card is marked "Moonshot, In Progress" with the status "Phase 2 of 6, demo Dec 7." The release counter stays at 4 / 5 until the beta ships. I'll add a reflection and update "My part" once the UI work is done.
+
 ## Deployment
 
 1. Uploaded `index.html` and `LOG.md` to the root of the `Portfolio` repo.

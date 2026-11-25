@@ -366,12 +366,12 @@
               Artifact 05
             </span>
             <span class="text-xs font-mono text-violet-600 dark:text-violet-400 flex items-center gap-1.5">
-              <i class="fa-solid fa-rocket"></i> Moonshot
+              <i class="fa-solid fa-rocket"></i> Moonshot &bull; In Progress
             </span>
           </div>
 
           <h3 class="text-xl font-bold text-gray-900 dark:text-white group-hover:text-violet-600 dark:group-hover:text-violet-400 transition-colors">
-            Convoy: Group Road Trips for Teslas
+            Veyntro: Group Road Trips for Teslas (Team Project)
           </h3>
 
           <div class="mt-3">
@@ -382,23 +382,45 @@
           </div>
 
           <div class="mt-4">
-            <span class="text-[10px] font-bold uppercase tracking-wider text-violet-600 dark:text-violet-400 block mb-1">The idea:</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-violet-600 dark:text-violet-400 block mb-1">Summary:</span>
             <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
-              Convoy would connect each car through the Tesla Fleet API and plan for the whole group: a shared destination, Superchargers that work for everyone, a live dashboard of each car's battery, ETA and charging status, and regroup suggestions when plans change. Later it could support any EV or gas car.
+              Veyntro (formerly Convoy) is an iOS app for Tesla owners driving together: one shared trip, a live group map with every car's battery, range and ETA, and one Supercharger stop picked automatically so the whole group can reach it. Mankirat Mann leads the build.
+            </p>
+          </div>
+
+          <div class="mt-4">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-violet-600 dark:text-violet-400 block mb-1">Built so far:</span>
+            <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
+              Sign-in, creating and joining trips with expiring invite codes, and vehicle and settings screens in Expo / React Native, on a Convex backend where every function checks trip membership. Other members only see a car's live data while the trip is active and its owner is sharing. A simulator drives test cars along an I-5 route so the live data works before real Teslas are connected, and CI runs the tests and a secret scan on every pull request. Next: connecting real Teslas, the automatic charger pick, the live map and a TestFlight beta.
+            </p>
+          </div>
+
+          <div class="mt-4">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-violet-600 dark:text-violet-400 block mb-1">My part:</span>
+            <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
+              I proposed adding gas cars to the group, so the live map would show them a route with a fuel stop that lines up with the Tesla owners' charging stop. Next, I'm building the app's user interface.
             </p>
           </div>
 
           <div class="mt-4 flex flex-wrap gap-2">
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-gray-900/80 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-gray-700/60">Expo / React Native</span>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-gray-900/80 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-gray-700/60">TypeScript</span>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-gray-900/80 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-gray-700/60">Convex</span>
             <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-gray-900/80 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-gray-700/60">Tesla Fleet API</span>
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-gray-900/80 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-gray-700/60">Route Planning</span>
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-gray-900/80 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-gray-700/60">Live Dashboard</span>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-gray-900/80 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-gray-700/60">Team Project</span>
           </div>
         </div>
 
         <div class="p-6 pt-0 mt-auto">
-          <div class="pt-4 border-t border-gray-200 dark:border-gray-700/60 flex items-center justify-between text-xs text-gray-500 dark:text-gray-400 font-mono">
-            <span>Status: Planning</span>
-            <span>Details to come</span>
+          <a href="https://github.com/manimann13/veyntro" target="_blank" rel="noopener"
+             class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold text-violet-700 dark:text-violet-300 border border-violet-300 dark:border-violet-700/60 hover:bg-violet-50 dark:hover:bg-violet-900/30 transition-colors">
+            <i class="fa-brands fa-github"></i>
+            <span>View Repository</span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-80"></i>
+          </a>
+          <div class="mt-3 pt-4 border-t border-gray-200 dark:border-gray-700/60 flex items-center justify-between text-xs text-gray-500 dark:text-gray-400 font-mono">
+            <span>Status: Phase 2 of 6</span>
+            <span>Demo: Dec 7</span>
           </div>
         </div>
       </div>
