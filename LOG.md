@@ -106,6 +106,14 @@ This is my record of what I asked the AI for while building my portfolio site, w
 
 **What I changed:** The card is marked "Moonshot, In Progress" with the status "Phase 2 of 6, demo Dec 7." The release counter stays at 4 / 5 until the beta ships. I'll add a reflection and update "My part" once the UI work is done.
 
+## Entry 12: Veyntro week 3 / 5 progress
+
+**What I asked:** I asked Claude Code to take the Veyntro update from Mankirat's portfolio (`manimann13.github.io/Portfolio`) and add it to my moonshot card as my week 3 / 5 progress.
+
+**What came back:** Claude Code read the Veyntro entry from his site's `cards.js`. Phase 3 (the secure Tesla API connection) and Phase 4 (the automatic group charging stop) are both finished and merged, and Gemini's audits found 7 and 9 issues that were all fixed. The first live test, a simulated car on a real Seattle to Portland trip, found the 29 Superchargers along I-5 correctly and exposed a ranking bug that was then fixed. The card now has a "Week 3 / 5 progress" list under "Built so far," and the next step listed there is Phase 5 (sending the stop to each car's navigation, ready status, off-route alerts and notifications).
+
+**What I changed:** The status now says "Phase 4 of 6 done." The release counter stays at 4 / 5, and "My part" is unchanged until the UI work is done.
+
 ## Deployment
 
 1. Uploaded `index.html` and `LOG.md` to the root of the `Portfolio` repo.

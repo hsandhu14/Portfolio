@@ -391,8 +391,18 @@
           <div class="mt-4">
             <span class="text-[10px] font-bold uppercase tracking-wider text-violet-600 dark:text-violet-400 block mb-1">Built so far:</span>
             <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
-              Sign-in, creating and joining trips with expiring invite codes, and vehicle and settings screens in Expo / React Native, on a Convex backend where every function checks trip membership. Other members only see a car's live data while the trip is active and its owner is sharing. A simulator drives test cars along an I-5 route so the live data works before real Teslas are connected, and CI runs the tests and a secret scan on every pull request. Next: connecting real Teslas, the automatic charger pick, the live map and a TestFlight beta.
+              Sign-in, creating and joining trips with expiring invite codes, and vehicle and settings screens in Expo / React Native, on a Convex backend where every function checks trip membership. Other members only see a car's live data while the trip is active and its owner is sharing. A simulator drives test cars along an I-5 route so the live data works before real Teslas are connected, and CI runs the tests and a secret scan on every pull request.
             </p>
+          </div>
+
+          <div class="mt-4">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-violet-600 dark:text-violet-400 block mb-1">Week 3 / 5 progress:</span>
+            <ul class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed list-disc pl-4 space-y-1.5">
+              <li><strong>Phase 3 merged (Tesla connection):</strong> encrypted storage for Tesla login tokens, a protected sign-in flow, converting raw Tesla car data into the app's own format, and the server setup for live car data. Gemini's independent audit found 7 issues, all fixed and backed by new tests. Connecting real cars waits on Tesla's developer registration.</li>
+              <li><strong>Phase 4 merged (automatic charging stop):</strong> gets the route from Google, finds Superchargers along it from a public US government charger database, and picks the best common stop for the group. No car may arrive anywhere below the trip's battery reserve, even using 20% more energy than expected; if any car's data is stale, planning pauses instead of guessing. Every pick explains why, and choosing a risky charger needs explicit approval. Gemini's audit found 9 issues, all fixed.</li>
+              <li><strong>First live test:</strong> a simulated car on a real Seattle to Portland trip. The route and the 29 Superchargers along I-5 were correct. It exposed a ranking bug (the top pick was a pointless 27-second charge at the start), which was fixed, along with a new "no stop needed" result. Work on the app screens has started.</li>
+              <li><strong>Next (Phase 5):</strong> sending the chosen stop to each car's navigation with the driver's OK, showing when each car is charged and ready, off-route alerts and push notifications. Then a field test with real cars and a TestFlight beta.</li>
+            </ul>
           </div>
 
           <div class="mt-4">
@@ -419,7 +429,7 @@
             <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-80"></i>
           </a>
           <div class="mt-3 pt-4 border-t border-gray-200 dark:border-gray-700/60 flex items-center justify-between text-xs text-gray-500 dark:text-gray-400 font-mono">
-            <span>Status: Phase 2 of 6</span>
+            <span>Status: Phase 4 of 6 done</span>
             <span>Demo: Dec 7</span>
           </div>
         </div>
