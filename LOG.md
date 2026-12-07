@@ -118,8 +118,7 @@ This is my record of what I asked the AI for while building my portfolio site, w
 
 **What I asked:** I gave Claude Code two screenshots of the latest Veyntro update (dated 12/06/2026) and asked it to add them to my moonshot card.
 
-**What came back:** A "Week 4 / 5 progress" list under the week 3 list, using the update's own wording: Phases 1–4 done, what is in progress in Phase 5 (sending the stop to each car, group ready times, a Supercharger map, privacy cleanup and TestFlight setup), how the app is built (Mankirat makes the product, privacy and cost decisions and approves every merge; an AI lead writes specs and tests first; Codex, Claude and Gemini build each task; every change is reviewed; about 600 automated tests), and what's next: multi-stop trips, the live Tesla connection, a TestFlight beta and a field test with real cars. The summary now uses the update's description of the app. The update was written in Mankirat's voice, so the card says "Mankirat makes" where it said "I make."
-
+**What came back:** A "Week 4 / 5 progress" list under the week 3 list, using the update's own wording: Phases 1–4 done, what is in progress in Phase 5 (sending the stop to each car, group ready times, a Supercharger map, privacy cleanup and TestFlight setup), how the app is built (I make the product, privacy and cost decisions and approve every merge; an AI lead writes specs and tests first; Codex, Claude and Gemini build each task; every change is reviewed; about 600 automated tests), and what's next: multi-stop trips, the live Tesla connection, a TestFlight beta and a field test with real cars. The summary now uses the update's description of the app.
 **What I changed:** The status now says "Phase 5 of 6 in progress." The release counter stays at 4 / 5, and "My part" is unchanged until the UI work is done.
 
 ## Deployment
